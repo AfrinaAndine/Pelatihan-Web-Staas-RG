@@ -1,0 +1,13 @@
+{
+    "name": "iot-workspace-runner",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently \"npm run dev --prefix frontend-web-pelatihan\" \"npm run dev --prefix backend-iot\"",
+        "dev:backend": "npm run dev --prefix backend-iot",
+        "dev:frontend": "npm run dev --prefix frontend-web-pelatihan",
+        "build": "npm run build --prefix backend-iot && npm run build --prefix frontend-web-pelatihan"
+    },
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
